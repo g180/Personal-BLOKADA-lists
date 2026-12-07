@@ -151,6 +151,7 @@
 0.0.0.0 itr.ad.abema.io
 0.0.0.0 jqyde7msbro2.com
 0.0.0.0 js.revsci.net
+0.0.0.0 kf.gauderyreligio.click
 0.0.0.0 lgt6lxnwuxjb.oqq4pjieyegm4yqiz376bf4o.cfd
 0.0.0.0 log.smartnews-ads.com
 0.0.0.0 logger-04.vty.dailymotion.com
