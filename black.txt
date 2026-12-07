@@ -102,6 +102,7 @@
 0.0.0.0 99.nbryb.com
 0.0.0.0 a.teads.tv
 0.0.0.0 a6.smartnews-ads.com
+0.0.0.0 aa.punkaactuary.com
 0.0.0.0 abema.adx.promo
 0.0.0.0 abemameas-adx.promo
 0.0.0.0 action.adzcore.com
@@ -127,6 +128,7 @@
 0.0.0.0 bestchoicedomain.info
 0.0.0.0 besttopappmobile.club
 0.0.0.0 bioresident10.live
+0.0.0.0 caudexintrine.com
 0.0.0.0 cdn.krxd.net
 0.0.0.0 cdn.petametrics.com
 0.0.0.0 cdn.smartnews-ads.com
@@ -152,9 +154,11 @@
 0.0.0.0 log.smartnews-ads.com
 0.0.0.0 logger-04.vty.dailymotion.com
 0.0.0.0 logs.ads.vungle.com
+0.0.0.0 nd.alfionaupleap.com
 0.0.0.0 no-ga-mi-panya.over-blog.com
 0.0.0.0 okhfyyfgw.com
 0.0.0.0 pebed.dm.gg
+0.0.0.0 ph.pavanesbedizen.com
 0.0.0.0 play3107.varbigwin8.live
 0.0.0.0 ponderaura.com
 0.0.0.0 prize0663.sandwichrldo16.live
