@@ -151,10 +151,12 @@
 0.0.0.0 itr.ad.abema.io
 0.0.0.0 jqyde7msbro2.com
 0.0.0.0 js.revsci.net
+0.0.0.0 lgt6lxnwuxjb.oqq4pjieyegm4yqiz376bf4o.cfd
 0.0.0.0 log.smartnews-ads.com
 0.0.0.0 logger-04.vty.dailymotion.com
 0.0.0.0 logs.ads.vungle.com
 0.0.0.0 nd.alfionaupleap.com
+0.0.0.0 nekostream.site
 0.0.0.0 no-ga-mi-panya.over-blog.com
 0.0.0.0 okhfyyfgw.com
 0.0.0.0 pebed.dm.gg
