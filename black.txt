@@ -143,6 +143,7 @@
 0.0.0.0 dix3.com
 0.0.0.0 e-10250.adzerk.net
 0.0.0.0 e.crashlytics.com
+0.0.0.0 ethnicexpressions.org
 0.0.0.0 full3bwhdd1aog.changeip.net
 0.0.0.0 funwarcab.club
 0.0.0.0 graph.facebook.com
